@@ -1,0 +1,475 @@
+{
+  "name": "Micronesia",
+  "slug": "micronesia",
+  "iso2": "FM",
+  "accent": "#75B2DD",
+  "capital": "Palikir",
+  "officialName": "Federated States of Micronesia",
+  "tagline": "Palikir departments for health, education, and the four states",
+  "population": "≈115,000",
+  "departmentsOnline": 7,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Health steps written for the national department and the state hospital",
+    "Education kept as its own department",
+    "State, municipality, and village routing across the four states"
+  ],
+  "priorityServices": [
+    "health-social-affairs",
+    "education",
+    "finance",
+    "justice",
+    "resource-development",
+    "transport-communication"
+  ],
+  "nationalFocus": "Separating Palikir national departments from the state offices in Chuuk, Pohnpei, Kosrae, and Yap.",
+  "geo": {
+    "levels": [
+      "State",
+      "Municipality",
+      "Village"
+    ],
+    "regions": [
+      {
+        "name": "Pohnpei",
+        "districts": [
+          {
+            "name": "Nett",
+            "areas": [
+              "Kolonia",
+              "Nett",
+              "Palikir"
+            ]
+          },
+          {
+            "name": "Kitti",
+            "areas": [
+              "Kitti",
+              "Enipein",
+              "Wone"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chuuk",
+        "districts": [
+          {
+            "name": "Weno",
+            "areas": [
+              "Weno",
+              "Nepukos",
+              "Mwan"
+            ]
+          },
+          {
+            "name": "Tol",
+            "areas": [
+              "Tol",
+              "Foupo",
+              "Wonip"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kosrae",
+        "districts": [
+          {
+            "name": "Lelu",
+            "areas": [
+              "Lelu",
+              "Tofol",
+              "Malem edge"
+            ]
+          },
+          {
+            "name": "Tafunsak",
+            "areas": [
+              "Tafunsak",
+              "Walung",
+              "Utwe"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Yap",
+        "districts": [
+          {
+            "name": "Colonia",
+            "areas": [
+              "Colonia",
+              "Tomil",
+              "Gagil"
+            ]
+          },
+          {
+            "name": "Rumung",
+            "areas": [
+              "Rumung",
+              "Maap",
+              "Gagil edge"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal republic in free association with the United States. Congress elects the president from among its members. Four states keep their own governments.",
+  "executive": "President Wesley Simina is head of state and head of government. Verified 2 December 2026. National departments sit in Palikir. Chuuk, Pohnpei, Kosrae, and Yap administer many daily services themselves.",
+  "repoDescription": "Micronesia citizen desk for President Wesley Simina's national departments, including Health and Social Affairs and Education, beside the four state governments.",
+  "sources": [
+    "https://gov.fm/",
+    "https://en.wikipedia.org/wiki/Government_of_the_Federated_States_of_Micronesia"
+  ],
+  "ministries": [
+    {
+      "slug": "health-social-affairs",
+      "name": "Department of Health and Social Affairs",
+      "icon": "Stethoscope",
+      "description": "The national Department of Health and Social Affairs sets health policy. State hospitals deliver most care.",
+      "services": [
+        {
+          "name": "State hospital file",
+          "description": "A patient opens a file at the state hospital Residents of Micronesia file this with Department of Health and Social Affairs."
+        },
+        {
+          "name": "Outer-island referral",
+          "description": "A dispensary refers a patient to the state hospital Residents of Micronesia file this with Department of Health and Social Affairs."
+        },
+        {
+          "name": "Child health card",
+          "description": "A dispensary updates a child health card Residents of Micronesia file this with Department of Health and Social Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Micronesia, which counter accepts State hospital file when the applicant lives outside the main city",
+        "A Outer-island referral file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Child health card after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the State hospital file packet, matching the civil identity record.",
+        "Scan Outer-island referral supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "State hospital file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at the state hospital Residents of Micronesia file this with Department of Health and Social Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the State hospital file form must match the identity document Micronesia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge State hospital file at Department of Health and Social Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Department of Education",
+      "icon": "GraduationCap",
+      "description": "The national Department of Education sets education standards. State departments run the schools.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public school Residents of Micronesia file this with Department of Education."
+        },
+        {
+          "name": "Student record",
+          "description": "A pupil requests a student record Residents of Micronesia file this with Department of Education."
+        },
+        {
+          "name": "Teacher certification query",
+          "description": "A teacher asks about state certification Residents of Micronesia file this with Department of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Micronesia, which counter accepts Public school place when the applicant lives outside the main city",
+        "A Student record file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Teacher certification query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan Student record supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Micronesia file this with Department of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Micronesia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Department of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Department of Finance and Administration",
+      "icon": "Banknote",
+      "description": "Finance and Administration handles the national budget, revenue, and Compact funds reporting.",
+      "services": [
+        {
+          "name": "Business licence tax",
+          "description": "A business pays the national or state licence the finance desk records Residents of Micronesia file this with Department of Finance and Administration."
+        },
+        {
+          "name": "Payroll query",
+          "description": "A national employee asks which pay run holds a salary Residents of Micronesia file this with Department of Finance and Administration."
+        },
+        {
+          "name": "Compact reporting question",
+          "description": "A state office asks which national finance report a grant needs Residents of Micronesia file this with Department of Finance and Administration."
+        }
+      ],
+      "commonIssues": [
+        "In Micronesia, which counter accepts Business licence tax when the applicant lives outside the main city",
+        "A Payroll query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Compact reporting question after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Business licence tax packet, matching the civil identity record.",
+        "Scan Payroll query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Business licence tax",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A business pays the national or state licence the finance desk records Residents of Micronesia file this with Department of Finance and Administration."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Business licence tax form must match the identity document Micronesia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Business licence tax at Department of Finance and Administration and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Department of Justice",
+      "icon": "Scale",
+      "description": "The Department of Justice covers immigration at the national level and legal advice to the executive.",
+      "services": [
+        {
+          "name": "Immigration entry question",
+          "description": "A non-citizen asks which entry rule applies Residents of Micronesia file this with Department of Justice."
+        },
+        {
+          "name": "Work authorization",
+          "description": "An employer asks about work authorization Residents of Micronesia file this with Department of Justice."
+        },
+        {
+          "name": "Legal aid pointer",
+          "description": "A person is pointed to the office that can advise on a criminal case Residents of Micronesia file this with Department of Justice."
+        }
+      ],
+      "commonIssues": [
+        "In Micronesia, which counter accepts Immigration entry question when the applicant lives outside the main city",
+        "A Work authorization file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Legal aid pointer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Immigration entry question packet, matching the civil identity record.",
+        "Scan Work authorization supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Immigration entry question",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A non-citizen asks which entry rule applies Residents of Micronesia file this with Department of Justice."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Immigration entry question form must match the identity document Micronesia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Immigration entry question at Department of Justice and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "resource-development",
+      "name": "Department of Resource and Development",
+      "icon": "Fish",
+      "description": "Resource and Development covers fisheries, agriculture, and tourism at the national level.",
+      "services": [
+        {
+          "name": "Fishing access query",
+          "description": "A vessel asks about fishing access Residents of Micronesia file this with Department of Resource and Development."
+        },
+        {
+          "name": "Agriculture seedling",
+          "description": "A farmer asks a state agriculture office about seedlings Residents of Micronesia file this with Department of Resource and Development."
+        },
+        {
+          "name": "Tourism permit",
+          "description": "An operator asks which permit a small tourism business needs Residents of Micronesia file this with Department of Resource and Development."
+        }
+      ],
+      "commonIssues": [
+        "In Micronesia, which counter accepts Fishing access query when the applicant lives outside the main city",
+        "A Agriculture seedling file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Tourism permit after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Fishing access query packet, matching the civil identity record.",
+        "Scan Agriculture seedling supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Fishing access query",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A vessel asks about fishing access Residents of Micronesia file this with Department of Resource and Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Fishing access query form must match the identity document Micronesia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Fishing access query at Department of Resource and Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport-communication",
+      "name": "Department of Transportation, Communication, and Infrastructure",
+      "icon": "Plane",
+      "description": "This department covers national shipping, aviation, and communications policy Residents of Micronesia use Department of Transportation, Communication, and Infrastructure for this work.",
+      "services": [
+        {
+          "name": "Field-ship schedule",
+          "description": "An outer island asks when the field ship is due Residents of Micronesia file this with Department of Transportation, Communication, and Infrastructure."
+        },
+        {
+          "name": "Air link complaint",
+          "description": "A passenger complains about a state air link Residents of Micronesia file this with Department of Transportation, Communication, and Infrastructure."
+        },
+        {
+          "name": "Telecom licence",
+          "description": "An operator asks about a communications licence Residents of Micronesia file this with Department of Transportation, Communication, and Infrastructure."
+        }
+      ],
+      "commonIssues": [
+        "In Micronesia, which counter accepts Field-ship schedule when the applicant lives outside the main city",
+        "A Air link complaint file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Telecom licence after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Field-ship schedule packet, matching the civil identity record.",
+        "Scan Air link complaint supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Field-ship schedule",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An outer island asks when the field ship is due Residents of Micronesia file this with Department of Transportation, Communication, and Infrastructure."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Field-ship schedule form must match the identity document Micronesia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Field-ship schedule at Department of Transportation, Communication, and Infrastructure and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment-emergency",
+      "name": "Department of Environment, Climate Change and Emergency Management",
+      "icon": "Trees",
+      "description": "This department covers climate, environment permits, and national emergency coordination.",
+      "services": [
+        {
+          "name": "Environment permit",
+          "description": "A project asks whether a national environment permit is required Residents of Micronesia file this with Department of Environment, Climate Change and Emergency Management."
+        },
+        {
+          "name": "Storm desk",
+          "description": "A state asks which national desk coordinates a storm Residents of Micronesia file this with Department of Environment, Climate Change and Emergency Management."
+        },
+        {
+          "name": "Climate project query",
+          "description": "A municipality asks about a climate project Residents of Micronesia file this with Department of Environment, Climate Change and Emergency Management."
+        }
+      ],
+      "commonIssues": [
+        "In Micronesia, which counter accepts Environment permit when the applicant lives outside the main city",
+        "A Storm desk file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Climate project query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Environment permit packet, matching the civil identity record.",
+        "Scan Storm desk supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Environment permit",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A project asks whether a national environment permit is required Residents of Micronesia file this with Department of Environment, Climate Change and Emergency Management."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Environment permit form must match the identity document Micronesia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Environment permit at Department of Environment, Climate Change and Emergency Management and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
